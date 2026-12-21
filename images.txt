@@ -63,6 +63,8 @@ rabbitmq:3.9.11-management
 eclipse-mosquitto:2.0.18 --platform=linux/arm64
 eclipse-mosquitto:2.0.18
 # emqx
+emqx/emqx:5.8.9 --platform=linux/arm64
+emqx/emqx:5.8.9
 emqx/emqx:4.4.19 --platform=linux/arm64
 emqx/emqx:4.4.19
 # canal
